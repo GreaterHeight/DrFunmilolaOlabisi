@@ -33,7 +33,7 @@ Form capture is not the same as an email marketing platform. This implementation
 
 ## WhatsApp
 
-The floating WhatsApp control is present on every page. The destination number is intentionally blank in `js/site-config.js` because no verified client WhatsApp number was supplied. Until configured, it routes visitors to the contact form with the WhatsApp enquiry type preselected. Set `whatsappNumber` to the verified international digits-only number to activate direct `wa.me` chat.
+The floating WhatsApp control is present on every page. The destination number is intentionally blank in `js/site-config.js` because no verified client WhatsApp number was supplied. Until configured, it routes visitors to the contact form with the WhatsApp enquiry type preselected. The verified destination +234 903 849 7566 is configured as `2349038497566` for direct `wa.me` chat.
 
 ## Video hero
 

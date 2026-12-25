@@ -5,7 +5,7 @@
 - [ ] Confirm Netlify detects `professional-enquiry` and `newsletter-subscription`.
 - [ ] Configure enquiry notification recipient and test delivery.
 - [ ] Define newsletter provider, list ownership, consent and unsubscribe workflow.
-- [ ] Add verified WhatsApp number to `js/site-config.js`.
+- [x] Configure verified WhatsApp number (+234 903 849 7566) in `js/site-config.js`.
 - [ ] Replace sitemap placeholder domain with approved canonical domain.
 - [ ] Add analytics only after provider/account approval and update privacy notice.
 
