@@ -1,12 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- TEMPLATE ONLY: replace https://APPROVED-DOMAIN.example with the verified production origin before publishing. -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://APPROVED-DOMAIN.example/</loc></url>
-  <url><loc>https://APPROVED-DOMAIN.example/about.html</loc></url>
-  <url><loc>https://APPROVED-DOMAIN.example/expertise.html</loc></url>
-  <url><loc>https://APPROVED-DOMAIN.example/experience.html</loc></url>
-  <url><loc>https://APPROVED-DOMAIN.example/projects.html</loc></url>
-  <url><loc>https://APPROVED-DOMAIN.example/achievements.html</loc></url>
-  <url><loc>https://APPROVED-DOMAIN.example/contact.html</loc></url>
-  <url><loc>https://APPROVED-DOMAIN.example/privacy.html</loc></url>
+  <url><loc>https://REPLACE-WITH-APPROVED-DOMAIN/</loc></url>
+  <url><loc>https://REPLACE-WITH-APPROVED-DOMAIN/about.html</loc></url>
+  <url><loc>https://REPLACE-WITH-APPROVED-DOMAIN/expertise.html</loc></url>
+  <url><loc>https://REPLACE-WITH-APPROVED-DOMAIN/experience.html</loc></url>
+  <url><loc>https://REPLACE-WITH-APPROVED-DOMAIN/speaking.html</loc></url>
+  <url><loc>https://REPLACE-WITH-APPROVED-DOMAIN/insights.html</loc></url>
+  <url><loc>https://REPLACE-WITH-APPROVED-DOMAIN/contact.html</loc></url>
 </urlset>

@@ -1,18 +1,28 @@
-# Content & Claim Register
+# Content & Claim Register — v2.0
 
-## Source-derived strategic content
-- Working project identity: Dr. Funmilola Olabisi. Public name styling remains unconfirmed.
-- Working positioning: An academic and institutional leader who strengthens the systems, governance and administrative practices that enable educational institutions and their people to thrive.
-- Five expertise pillars: Academic Administration and Registry Excellence; Institutional Governance, Policy and Compliance; Records Integrity, Data and Reporting; Leadership, Professional Excellence and People Development; Intercultural and Cross-Cultural Mission Leadership.
-- Brand personality: authoritative, scholarly, meticulous, purposeful, refined and approachable.
+## Grounded professional facts used
 
-## Creative interpretation / original project copy
-- Homepage hero headline: “Building the systems that help institutions thrive.”
-- Editorial statement about institutional strength and everyday systems. This is project-created copy and not a client quotation.
-- Explanatory copy across About, Expertise, Experience and Achievements pages.
+- Name shown: Dr. Funmilola Olabisi (working public-name form; confirm exact credential styling before launch).
+- Professional identity in source: Academic Administrator · Institutional Leader · Educator · Cross-Cultural Mission Leader.
+- Core areas: academic administration and registry management; institutional records and database management; policy formulation and administrative governance; institutional compliance; academic and examination board participation; institutional planning and event management; educational leadership; administrative reporting; cross-cultural mission and intercultural studies; leadership, mentorship and stakeholder engagement.
+- Digital competencies: Microsoft Excel for data management, analysis and reporting; Power BI for data visualisation and dashboards; basic knowledge of Python; Microsoft PowerPoint for professional presentations and reporting.
+- Brand positioning and audiences are based on the supplied Personal Brand Definition and current brand/project documents.
 
-## Not asserted as fact
-- Current role, employer, dates, credentials, awards, publications, institutional outcomes, testimonials, public contact details, social profiles, services offered, institutional endorsement.
+## Editorial interpretation
 
-## Brand line status
-“Institutional Excellence. Academic Leadership. People Development.” is marked as pending brand-owner approval in the brand system. It is not used as a public tagline in the website copy.
+The site uses original strategic/editorial framing, including the idea that administrative systems are institutional infrastructure and that records integrity supports institutional trust. These are creative thought-leadership positions developed for the platform, not quotations or claims of prior publication.
+
+## Deliberately not asserted
+
+- Current employer, appointment, rank or institutional affiliation.
+- Exact employment chronology or dates.
+- Specific academic degrees, awarding institutions, awards or honours.
+- Quantified impact, project results, client testimonials or institutional metrics.
+- Speaking fees, availability, event history beyond what is visible in the supplied presentation photographs.
+- Consulting/advisory services or formal programmes not approved in the project documents.
+- Public email, phone number, WhatsApp number, LinkedIn URL or postal address.
+- Institutional endorsement or permission to use logos, crests or marks.
+
+## Publication checks
+
+The brand definition states that the strategic baseline is subject to client validation. Before launch, verify the public name/credential style, current designation, affiliations, qualifications, chronology, public contact details, image rights and institutional-mark permissions.

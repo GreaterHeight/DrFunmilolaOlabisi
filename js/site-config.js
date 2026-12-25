@@ -1,16 +1,16 @@
 window.FO_CONFIG = {
-  workingName: "Dr. Funmilola Olabisi",
-  positioning: "An academic and institutional leader who strengthens the systems, governance and administrative practices that enable educational institutions and their people to thrive.",
-  brandLine: "Institutional Excellence. Academic Leadership. People Development.",
-  publicEmail: "",
-  phone: "",
-  whatsapp: "",
-  linkedin: "",
+  publicName: "Dr. Funmilola Olabisi",
   canonicalUrl: "",
+  publicEmail: "",
+  publicPhone: "",
+  whatsappNumber: "",
+  linkedinUrl: "",
+  newsletterProvider: "netlify-forms",
+  contactProvider: "netlify-forms",
   analyticsProvider: "",
   analyticsId: "",
   analyticsEnabled: false,
-  brandLineApproved: false,
-  publicNameConfirmed: false,
-  contactEnabled: false
+  // Do not populate these with guessed contact details.
+  // WhatsApp must be supplied as digits only, international format, e.g. 234XXXXXXXXXX.
+  // Netlify Forms requires deployment to Netlify and form notifications configured.
 };

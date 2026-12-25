@@ -1,16 +1,21 @@
-(function(){
- const cfg=window.FO_CONFIG||{};
- const toggle=document.querySelector('.menu-toggle'), nav=document.querySelector('.nav-links');
- if(toggle&&nav){
-  const close=()=>{nav.classList.remove('open');toggle.setAttribute('aria-expanded','false');toggle.setAttribute('aria-label','Open navigation')};
-  toggle.addEventListener('click',()=>{const open=nav.classList.toggle('open');toggle.setAttribute('aria-expanded',String(open));toggle.setAttribute('aria-label',open?'Close navigation':'Open navigation')});
-  nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',close));
-  document.addEventListener('keydown',e=>{if(e.key==='Escape'&&nav.classList.contains('open')){close();toggle.focus()}});
-  document.addEventListener('click',e=>{if(nav.classList.contains('open')&&!nav.contains(e.target)&&!toggle.contains(e.target))close()});
-  window.addEventListener('resize',()=>{if(window.innerWidth>720)close()});
- }
- document.querySelectorAll('[data-year]').forEach(n=>n.textContent=new Date().getFullYear());
- const page=document.body.dataset.page;document.querySelectorAll('[data-nav]').forEach(a=>{if(a.dataset.nav===page)a.setAttribute('aria-current','page')});
- if('IntersectionObserver'in window&&!matchMedia('(prefers-reduced-motion: reduce)').matches){const io=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('is-visible');io.unobserve(e.target)}}),{threshold:.08});document.querySelectorAll('.reveal').forEach(el=>io.observe(el));}else document.querySelectorAll('.reveal').forEach(el=>el.classList.add('is-visible'));
- const form=document.querySelector('#enquiry-form');if(form){const status=form.querySelector('.form-status');form.addEventListener('submit',e=>{e.preventDefault();if(!form.reportValidity())return;const d=new FormData(form);const subject=encodeURIComponent('Professional enquiry for Dr. Funmilola Olabisi');const body=encodeURIComponent(`Name: ${d.get('name')}\nEmail: ${d.get('email')}\nOrganisation: ${d.get('organisation')||'Not supplied'}\nEnquiry: ${d.get('message')}`);if(cfg.publicEmail){window.location.href=`mailto:${cfg.publicEmail}?subject=${subject}&body=${body}`;status.textContent='Your email application should open with the enquiry prepared. You must send the message from your email application.';}else{status.textContent='Enquiry delivery is not configured. Your information has not been sent or stored. Please do not submit sensitive or confidential information through this staging form.';}});}
+
+(() => {
+ const cfg = window.FO_CONFIG || {};
+ const toggle = document.querySelector('.menu-toggle');
+ const nav = document.querySelector('.nav-links');
+ if(toggle && nav){toggle.addEventListener('click',()=>{const open=nav.classList.toggle('open');toggle.setAttribute('aria-expanded',String(open));toggle.setAttribute('aria-label',open?'Close navigation':'Open navigation')})}
+ document.querySelectorAll('[data-year]').forEach(el=>el.textContent=new Date().getFullYear());
+ const reveal = document.querySelectorAll('.reveal');
+ if('IntersectionObserver' in window){const io=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('visible');io.unobserve(e.target)}}),{threshold:.12});reveal.forEach(el=>io.observe(el))}else reveal.forEach(el=>el.classList.add('visible'));
+ const wa = document.querySelector('.whatsapp-float');
+ if(wa){wa.addEventListener('click',e=>{const n=(cfg.whatsappNumber||'').replace(/\D/g,'');if(n.length>=10){wa.href=`https://wa.me/${n}?text=${encodeURIComponent('Hello Dr. Funmilola Olabisi. I would like to make a professional enquiry.')}`}else{e.preventDefault();window.location.href='contact.html?channel=whatsapp'}});if((cfg.whatsappNumber||'').replace(/\D/g,'').length>=10)wa.href=`https://wa.me/${cfg.whatsappNumber.replace(/\D/g,'')}?text=${encodeURIComponent('Hello Dr. Funmilola Olabisi. I would like to make a professional enquiry.')}`;}
+ const params = new URLSearchParams(location.search);
+ const ch = params.get('channel');
+ const requestedInterest = params.get('interest');
+ const interest = document.querySelector('[name="interest"]');
+ if(requestedInterest && interest){const allowed=['Speaking engagement','Teaching / academic engagement','Mentorship / professional development','Academic administration / institutional discussion','Research / knowledge exchange','Other professional enquiry'];if(allowed.includes(requestedInterest))interest.value=requestedInterest;}
+ if(ch==='whatsapp' && interest){interest.value='Other professional enquiry';const msg=document.querySelector('[name="message"]');if(msg)msg.value='I would like to connect via WhatsApp. Please contact me using the details I provide below.'}
+ document.querySelectorAll('form[data-netlify="true"]').forEach(form=>{
+   form.addEventListener('submit',()=>{const s=form.querySelector('.form-status');if(s)s.textContent='Submitting…'});
+ });
 })();

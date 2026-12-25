@@ -1,29 +1,27 @@
-# Image Prompts & Asset Governance — Dr. Funmilola Olabisi
+# Dr. Funmilola Olabisi — Image & Motion Asset Plan
 
-## Supplied real-person source assets
+## Approved source photography
 
-The nine photographs in `assets/images/` are client-supplied approved source photography. They are not AI-generation prompts. Preserve the original source files in the project archive and use derivatives only where responsive/performance handling requires them.
+The following client-supplied photographs are the only source images used to depict Dr. Olabisi. Do not generate substitute portraits or alter her identity.
 
-| Production file | Source description | Intended use | Status |
-|---|---|---|---|
-| `office-landscape.webp` | Landscape office portrait | Homepage hero background | Source asset; responsive crop required |
-| `office-portrait.webp` | Vertical office portrait | Supporting homepage/profile imagery | Source asset |
-| `speaking-wide.webp` | Speaking at lectern, wide | Relevant expertise/speaking context | Source asset; event permissions check |
-| `speaking-side.webp` | Speaking at lectern, side angle | Supporting speaking context | Source asset; event permissions check |
-| `academic-regalia-close.webp` | Close portrait in academic regalia | Archive/possible achievements context | Hold from public placement pending insignia/occasion clearance |
-| `formal-portrait.webp` | Formal portrait, purple attire | About/profile portrait | Source asset |
-| `academic-regalia-full.webp` | Full-length academic regalia | Archive/possible achievements context | Hold from public placement pending insignia/occasion clearance |
-| `academic-regalia-02.webp` | Vertical academic-regalia portrait | Archive | Hold pending context/permissions |
-| `academic-regalia-03.webp` | Vertical academic-regalia portrait | Archive | Hold pending context/permissions |
+| File | Placement |
+|---|---|
+| `assets/images/formal-portrait.webp` | Profile portrait, About |
+| `assets/images/office-landscape.webp` | Cinematic hero film and homepage |
+| `assets/images/office-portrait.webp` | About / supporting profile |
+| `assets/images/speaking-wide.webp` | Speaking page / homepage |
+| `assets/images/speaking-side.webp` | Speaking page / cinematic hero film |
+| `assets/images/academic-regalia-full.webp` | Achievements, subject to insignia permission |
+| `assets/images/academic-regalia-close.webp` | Achievements, subject to insignia permission |
+| `assets/images/academic-regalia-02.webp` | Optional supporting asset |
+| `assets/images/academic-regalia-03.webp` | Optional supporting asset |
 
-## No generated portrait prompts
+## Executive hero video
 
-Do not generate substitute portraits or documentary depictions of Dr. Olabisi. A new non-personal supporting visual may be commissioned only where the page strategy requires it and it does not fabricate evidence, institutional settings or events.
+`assets/video/executive-hero-loop.mp4` is an original 13.4-second, muted MP4 motion sequence assembled from the approved office and speaking photographs using restrained Ken Burns movement and crossfades. It is not footage of a newly filmed event. The sequence preserves the client's real identity and uses no generated person or fabricated scene.
 
-## Required asset metadata
+Poster: `assets/video/executive-hero-poster.jpg`
 
-For each production image record source filename, checksum, dimensions, page/section, alt text, crop/focal point, responsive derivatives, rights/consent status and publication status.
+## New image generation prompts
 
-## Page-level hero usage
-
-Page-level hero backgrounds use existing approved source photographs with restrained Forest Green overlays and responsive focal positioning. No new portrait-generation prompts are required. The crop/overlay must be checked at real mobile and desktop breakpoints; do not let copy obscure the subject's face or the speaking context.
+No AI portrait prompts are required for the supplied subject photographs. Any future supporting imagery should be contextual, non-identifying and only created where the approved scope and editorial content justify it. Avoid generic stock-photo clichés, fake university crests, fake certificates, fake event banners and fabricated institutional scenes.
