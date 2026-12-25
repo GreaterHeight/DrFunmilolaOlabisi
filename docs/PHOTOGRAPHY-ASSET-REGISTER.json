@@ -1,0 +1,92 @@
+[
+  {
+    "path": "assets/images/academic-regalia-02.webp",
+    "bytes": 23784,
+    "sha256": "3d5cb266310c2a4ff64b01bbde4f0c9d604792f3e6c723d13e819d7af844ea3e",
+    "dimensions_px": [
+      487,
+      1080
+    ],
+    "source_status": "client-supplied approved source photograph"
+  },
+  {
+    "path": "assets/images/academic-regalia-03.webp",
+    "bytes": 30388,
+    "sha256": "88339e27dcce4427e82e368eb79694a02185bfb479d32609211f12a56551ba5c",
+    "dimensions_px": [
+      487,
+      1080
+    ],
+    "source_status": "client-supplied approved source photograph"
+  },
+  {
+    "path": "assets/images/academic-regalia-close.webp",
+    "bytes": 22618,
+    "sha256": "d61cc168b38a4eea58ace63408ebcd5938fad2cb610be131699269cdb9c38dcd",
+    "dimensions_px": [
+      487,
+      1080
+    ],
+    "source_status": "client-supplied approved source photograph"
+  },
+  {
+    "path": "assets/images/academic-regalia-full.webp",
+    "bytes": 42992,
+    "sha256": "dd1a57ca774ed6d3a078e28abfdf2ba72c11c10b2bce7d92d2f980db285181db",
+    "dimensions_px": [
+      750,
+      1000
+    ],
+    "source_status": "client-supplied approved source photograph"
+  },
+  {
+    "path": "assets/images/formal-portrait.webp",
+    "bytes": 43932,
+    "sha256": "0a69fc4a9931de46b8155593724e87c6081afaad4a65e00bcbbd243c1001aa48",
+    "dimensions_px": [
+      672,
+      896
+    ],
+    "source_status": "client-supplied approved source photograph"
+  },
+  {
+    "path": "assets/images/office-landscape.webp",
+    "bytes": 42352,
+    "sha256": "e90ec399ea7ddf03e4ec40325b98bf266d9cb1037d8e44e58101f232afb7c1e6",
+    "dimensions_px": [
+      960,
+      640
+    ],
+    "source_status": "client-supplied approved source photograph"
+  },
+  {
+    "path": "assets/images/office-portrait.webp",
+    "bytes": 42620,
+    "sha256": "e0d7cfb550deda6b749b10cee8e25a7823cec4491483a146dc4a5063f79426c5",
+    "dimensions_px": [
+      672,
+      896
+    ],
+    "source_status": "client-supplied approved source photograph"
+  },
+  {
+    "path": "assets/images/speaking-side.webp",
+    "bytes": 33964,
+    "sha256": "6edb7e3580399231081d55ef5bc45a4afeb745e494ea99b53c5c4b990c56b5c7",
+    "dimensions_px": [
+      960,
+      640
+    ],
+    "source_status": "client-supplied approved source photograph"
+  },
+  {
+    "path": "assets/images/speaking-wide.webp",
+    "bytes": 43744,
+    "sha256": "4b52d4fe5abe5e011c97b6972eb585c2fa5b938a81aa09693f727678da3e164c",
+    "dimensions_px": [
+      960,
+      640
+    ],
+    "source_status": "client-supplied approved source photograph"
+  }
+]

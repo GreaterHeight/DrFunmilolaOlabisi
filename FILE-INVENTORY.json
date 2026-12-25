@@ -1,0 +1,157 @@
+[
+  {
+    "path": "Image-prompts.md",
+    "bytes": 2462,
+    "sha256": "1e6e604c7cbee9ed28dd46a7d49a918143bbe740a3467ed4efe3e78cfa7ad055"
+  },
+  {
+    "path": "README.md",
+    "bytes": 2208,
+    "sha256": "3d2b8f31a4e0f1df6f2d60bf0990654c32b75fb3451ad41844a6643a6073ff0d"
+  },
+  {
+    "path": "about.html",
+    "bytes": 6279,
+    "sha256": "54d54de0b7a21d810e7bdc8ecd236722e9e6eb9512e42f881be0e437abda25fa"
+  },
+  {
+    "path": "achievements.html",
+    "bytes": 6093,
+    "sha256": "089bee162b324d22d2b9b76a03a1e93fef01e5d77d58d879587d96d6bdd4192d"
+  },
+  {
+    "path": "assets/favicon.svg",
+    "bytes": 164,
+    "sha256": "c8c39fe175b2fccf14a74a7f4f14134aae01a53ba9fd8f9a794fa71493ca991b"
+  },
+  {
+    "path": "assets/images/academic-regalia-02.webp",
+    "bytes": 23784,
+    "sha256": "3d5cb266310c2a4ff64b01bbde4f0c9d604792f3e6c723d13e819d7af844ea3e"
+  },
+  {
+    "path": "assets/images/academic-regalia-03.webp",
+    "bytes": 30388,
+    "sha256": "88339e27dcce4427e82e368eb79694a02185bfb479d32609211f12a56551ba5c"
+  },
+  {
+    "path": "assets/images/academic-regalia-close.webp",
+    "bytes": 22618,
+    "sha256": "d61cc168b38a4eea58ace63408ebcd5938fad2cb610be131699269cdb9c38dcd"
+  },
+  {
+    "path": "assets/images/academic-regalia-full.webp",
+    "bytes": 42992,
+    "sha256": "dd1a57ca774ed6d3a078e28abfdf2ba72c11c10b2bce7d92d2f980db285181db"
+  },
+  {
+    "path": "assets/images/formal-portrait.webp",
+    "bytes": 43932,
+    "sha256": "0a69fc4a9931de46b8155593724e87c6081afaad4a65e00bcbbd243c1001aa48"
+  },
+  {
+    "path": "assets/images/office-landscape.webp",
+    "bytes": 42352,
+    "sha256": "e90ec399ea7ddf03e4ec40325b98bf266d9cb1037d8e44e58101f232afb7c1e6"
+  },
+  {
+    "path": "assets/images/office-portrait.webp",
+    "bytes": 42620,
+    "sha256": "e0d7cfb550deda6b749b10cee8e25a7823cec4491483a146dc4a5063f79426c5"
+  },
+  {
+    "path": "assets/images/speaking-side.webp",
+    "bytes": 33964,
+    "sha256": "6edb7e3580399231081d55ef5bc45a4afeb745e494ea99b53c5c4b990c56b5c7"
+  },
+  {
+    "path": "assets/images/speaking-wide.webp",
+    "bytes": 43744,
+    "sha256": "4b52d4fe5abe5e011c97b6972eb585c2fa5b938a81aa09693f727678da3e164c"
+  },
+  {
+    "path": "contact.html",
+    "bytes": 5095,
+    "sha256": "ec929832fbf6e94415e271592663386f7e7e5f6b48cae2b52b1e9c027b34ba57"
+  },
+  {
+    "path": "css/site.css",
+    "bytes": 12581,
+    "sha256": "e9ceae49bd406d3d5b824383c0e3aec872a0180b1e830b517eb6aa87f649aea9"
+  },
+  {
+    "path": "docs/CONTENT-AND-CLAIM-REGISTER.md",
+    "bytes": 2528,
+    "sha256": "2eb5fa9569ca8d829394bdc486343888e61436a0e9b52a13e0ad26797bc0e53f"
+  },
+  {
+    "path": "docs/LAUNCH-READINESS.md",
+    "bytes": 2538,
+    "sha256": "441158df23f56933239adf17740f46582d1c95909dc38739c652cb4ae1eb716c"
+  },
+  {
+    "path": "docs/PHOTOGRAPHY-ASSET-REGISTER.json",
+    "bytes": 2526,
+    "sha256": "4e141afd6b9a56453a5bb534a399fc0fac50a4ea5728a07b3c06bf562f55e823"
+  },
+  {
+    "path": "docs/PHOTOGRAPHY-ASSET-REGISTER.md",
+    "bytes": 2349,
+    "sha256": "d641d2da9ab6140b0162f7b5189569ea0148c9bc49aef74b7b966408b9e7f0ee"
+  },
+  {
+    "path": "docs/PRODUCTION-DELIVERY-REPORT.md",
+    "bytes": 5192,
+    "sha256": "c5ea62dcf272a92f9987b31a7a66d3dc0739187c208051ae5dcb4ae606b08f5f"
+  },
+  {
+    "path": "docs/Project-Brief-Dr-Funmilola-Olabisi-v1.1.md",
+    "bytes": 55954,
+    "sha256": "06284f485acf3c2f6152e7d1c3a5d51c42c36d3ff1e8c24a525c62c03a5336d7"
+  },
+  {
+    "path": "experience.html",
+    "bytes": 7552,
+    "sha256": "943452b9efd98e56ec86cd17228417f4c2447b87aeea9383f32a1c2692bebb29"
+  },
+  {
+    "path": "expertise.html",
+    "bytes": 8890,
+    "sha256": "cac3f5230360ede0e68e31a995991abee11d7b3531d1bc1b0fc47cb88c330cc3"
+  },
+  {
+    "path": "index.html",
+    "bytes": 11836,
+    "sha256": "cc373087653ccde26dc8cae190457fffefe54a3e62f87ed72cc15bbc629b5da0"
+  },
+  {
+    "path": "js/site-config.js",
+    "bytes": 573,
+    "sha256": "f1ec49054c333a1a2c9dda99367af10ada71ea77bafa2ae92c8e3afa046f2ba0"
+  },
+  {
+    "path": "js/site.js",
+    "bytes": 2510,
+    "sha256": "53e6c75550b6e60422205b826cec40ac26239d3abceaed4a8d911396232ad2ae"
+  },
+  {
+    "path": "privacy.html",
+    "bytes": 4944,
+    "sha256": "8c61ea399b8a2c04505fbd687c3fbaaa8a11a6835d904a64114b2df6e5136b8f"
+  },
+  {
+    "path": "projects.html",
+    "bytes": 7047,
+    "sha256": "aad20b9a19787f307b43489906cf91a2be08edd51d1901654cceeda14d92843a"
+  },
+  {
+    "path": "robots.txt",
+    "bytes": 107,
+    "sha256": "2762d295856f5a91635545e08d64717b78121122518cfcb051d0a7ae4efc9115"
+  },
+  {
+    "path": "sitemap.xml",
+    "bytes": 778,
+    "sha256": "5bfb47ddbb943f83b6feb3c26d6c31c50434ee2929c18a32c3a56e126c52405e"
+  }
+]
