@@ -1,6 +1,6 @@
 {
   "project": "Dr. Funmilola Olabisi Website",
-  "version": "2.1",
+  "version": "2.3",
   "files": [
     "Image-prompts.md",
     "README.md",
@@ -63,5 +63,9 @@
     "speaking.html",
     "sw.js",
     "thank-you.html"
+  ],
+  "notes": "Header refinement: uppercase navigation, spaced search/dark-mode/language controls, accessible in-page search.",
+  "changes": [
+    "Navigation utilities moved outside collapsible nav; persistent mobile visibility, improved spacing and reversible limited language toggle."
   ]
 }
