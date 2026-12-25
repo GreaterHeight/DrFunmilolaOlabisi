@@ -25,7 +25,7 @@ Open `index.html` in a browser, or serve the directory with any static HTTP serv
 The package includes `netlify.toml` and uses Netlify Forms for enquiry and newsletter capture. Deploy the directory to Netlify, verify form detection and configure form notifications.
 
 ## Configuration
-Edit `js/site-config.js`. Do not populate public contact details with guesses. In particular, `whatsappNumber` must be the verified international digits-only number. Until it is configured, the floating WhatsApp control routes to the enquiry form.
+Edit `js/site-config.js` for future configuration. The verified WhatsApp destination +234 903 849 7566 is already configured.
 
 ## Hero video
 `assets/video/executive-hero-loop.mp4` is a 13.4-second MP4 motion film assembled from the client's approved photographs. It is muted, loops and has a poster fallback. It is not live-action filmed footage.
