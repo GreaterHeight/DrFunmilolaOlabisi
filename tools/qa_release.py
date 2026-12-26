@@ -65,7 +65,7 @@ except Exception as exc:
     check('Manifest JSON', False, str(exc))
 
 sw = (ROOT/'sw.js').read_text(encoding='utf-8')
-check('Service worker cache version v2.9', "CACHE_VERSION = 'v2.9'" in sw)
+check('Service worker cache version v3.1', "CACHE_VERSION = 'v3.1'" in sw)
 paths = re.findall(r"'((?:\./)[^']+)'", sw)
 missing = [p for p in paths if not (ROOT/p).exists()]
 check('Service worker precache paths exist', not missing, ', '.join(missing))

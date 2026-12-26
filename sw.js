@@ -1,6 +1,6 @@
-/* Dr. Funmilola Olabisi PWA service worker — v2.9 */
+/* Dr. Funmilola Olabisi PWA service worker — v3.1 */
 const CACHE_PREFIX = 'dr-olufunmi-olabisi-';
-const CACHE_VERSION = 'v2.9';
+const CACHE_VERSION = 'v3.1';
 const CACHE_NAME = `${CACHE_PREFIX}${CACHE_VERSION}`;
 const BASE = self.registration.scope;
 const CORE_PATHS = [
