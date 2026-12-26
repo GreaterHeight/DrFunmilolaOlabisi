@@ -1,0 +1,26 @@
+# Dr. Funmilola Olabisi — Website Guide
+
+This file is a machine-readable orientation to the public website. It intentionally avoids unverified credentials, institutional endorsements, quantified outcomes and service claims.
+
+## Public pages
+- Home: /index.html
+- About: /about.html
+- Expertise: /expertise.html
+- Experience: /experience.html
+- Speaking and teaching enquiries: /speaking.html
+- Insights: /insights.html
+- Projects and contributions: /projects.html
+- Achievements: /achievements.html
+- Contact: /contact.html
+
+## Editorial themes
+Academic administration; institutional systems; records integrity; data-informed administration; policy and compliance; leadership and professional development.
+
+## Content status
+The Insights articles are original editorial perspectives prepared for this website. They are not represented as previously published articles or verbatim quotations from Dr. Olabisi. Confirm public biography, credentials, affiliations, achievements and availability against owner-approved source material before relying on them as factual claims.
+
+## Contact
+Use the contact page for professional enquiries. A submitted enquiry is not confirmation of availability or an engagement.
+
+## Site limitations
+The canonical domain is not yet approved in the project configuration. Sitemap host values and canonical/hreflang placeholders must be replaced only after the domain and language URL structure are confirmed. Contact and newsletter delivery depend on deployment-level form handling and notification configuration.

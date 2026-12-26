@@ -1,71 +1,415 @@
 {
-  "project": "Dr. Funmilola Olabisi Website",
-  "version": "2.3",
+  "release": "v2.9",
   "files": [
-    "Image-prompts.md",
-    "README.md",
-    "about.html",
-    "achievements.html",
-    "assets/favicon.svg",
-    "assets/images/academic-regalia-02.webp",
-    "assets/images/academic-regalia-03.webp",
-    "assets/images/academic-regalia-close.webp",
-    "assets/images/academic-regalia-full.webp",
-    "assets/images/formal-portrait.webp",
-    "assets/images/office-landscape.webp",
-    "assets/images/office-portrait.webp",
-    "assets/images/speaking-side.webp",
-    "assets/images/speaking-wide.webp",
-    "assets/images/variants/academic-regalia-02-480.webp",
-    "assets/images/variants/academic-regalia-02-960.webp",
-    "assets/images/variants/academic-regalia-03-480.webp",
-    "assets/images/variants/academic-regalia-03-960.webp",
-    "assets/images/variants/academic-regalia-close-480.webp",
-    "assets/images/variants/academic-regalia-close-960.webp",
-    "assets/images/variants/academic-regalia-full-480.webp",
-    "assets/images/variants/academic-regalia-full-960.webp",
-    "assets/images/variants/formal-portrait-480.webp",
-    "assets/images/variants/formal-portrait-960.webp",
-    "assets/images/variants/office-landscape-480.webp",
-    "assets/images/variants/office-landscape-960.webp",
-    "assets/images/variants/office-portrait-480.webp",
-    "assets/images/variants/office-portrait-960.webp",
-    "assets/images/variants/speaking-side-480.webp",
-    "assets/images/variants/speaking-side-960.webp",
-    "assets/images/variants/speaking-wide-480.webp",
-    "assets/images/variants/speaking-wide-960.webp",
-    "assets/images/whatsapp-icon.png",
-    "assets/images/whatsapp-icon.svg",
-    "assets/video/executive-hero-loop.mp4",
-    "assets/video/executive-hero-poster.jpg",
-    "contact.html",
-    "css/site.css",
-    "docs/CONTENT-AND-CLAIM-REGISTER.md",
-    "docs/HERO-VIDEO-SHOT-PLAN.md",
-    "docs/IMPLEMENTATION-AND-INTEGRATION.md",
-    "docs/INTERNATIONAL-DARKMODE-PWA.md",
-    "docs/LAUNCH-CHECKLIST.md",
-    "experience.html",
-    "expertise.html",
-    "index.html",
-    "insight-institutional-integrity.html",
-    "insight-invisible-architecture.html",
-    "insight-records-to-insight.html",
-    "insights.html",
-    "js/site-config.js",
-    "js/site.js",
-    "manifest.webmanifest",
-    "netlify.toml",
-    "privacy.html",
-    "projects.html",
-    "robots.txt",
-    "sitemap.xml",
-    "speaking.html",
-    "sw.js",
-    "thank-you.html"
-  ],
-  "notes": "Header refinement: uppercase navigation, spaced search/dark-mode/language controls, accessible in-page search.",
-  "changes": [
-    "Navigation utilities moved outside collapsible nav; persistent mobile visibility, improved spacing and reversible limited language toggle."
+    {
+      "path": "Image-prompts.md",
+      "size_bytes": 1779,
+      "sha256": "04ef13836ca7c7976b8f74e1464fa7a7f4ab805416b11f221dc66bda60453e4f"
+    },
+    {
+      "path": "README.md",
+      "size_bytes": 3909,
+      "sha256": "d6a27781fc0b989a440ed05ef778f131ebdc97c991f7d16bf5c3469b56d14120"
+    },
+    {
+      "path": "about.html",
+      "size_bytes": 11839,
+      "sha256": "eab9128ded24411e1ed9389a9420261f959a254c62c11980e9f4730d91ac70c5"
+    },
+    {
+      "path": "achievements.html",
+      "size_bytes": 10344,
+      "sha256": "8f74deade64aabbbeb6bfa3d140ceeae8e669bbb2c3cb50238912813b4f15260"
+    },
+    {
+      "path": "assets/favicon.svg",
+      "size_bytes": 299,
+      "sha256": "7a73e915fbf85213df90274755f1ff68912b13a108e6f6f35abc013059896e5b"
+    },
+    {
+      "path": "assets/icons/icon-192.png",
+      "size_bytes": 4300,
+      "sha256": "5f69e66015042413149624b5d57922509c241951945fe15480cd3050655d9a1e"
+    },
+    {
+      "path": "assets/icons/icon-512.png",
+      "size_bytes": 11184,
+      "sha256": "417478ca1869fd1970914b52587aaeb0c7b3c8512f789645b9ecf277c034f1cc"
+    },
+    {
+      "path": "assets/icons/icon-maskable-512.png",
+      "size_bytes": 8873,
+      "sha256": "474aa6fe8a1f22512c3b97db955a6fbbc0fbe26480ec222bcd32c8b5a1afe5ff"
+    },
+    {
+      "path": "assets/images/academic-regalia-02.webp",
+      "size_bytes": 23784,
+      "sha256": "3d5cb266310c2a4ff64b01bbde4f0c9d604792f3e6c723d13e819d7af844ea3e"
+    },
+    {
+      "path": "assets/images/academic-regalia-03.webp",
+      "size_bytes": 30388,
+      "sha256": "88339e27dcce4427e82e368eb79694a02185bfb479d32609211f12a56551ba5c"
+    },
+    {
+      "path": "assets/images/academic-regalia-close.webp",
+      "size_bytes": 22618,
+      "sha256": "d61cc168b38a4eea58ace63408ebcd5938fad2cb610be131699269cdb9c38dcd"
+    },
+    {
+      "path": "assets/images/academic-regalia-full.webp",
+      "size_bytes": 42992,
+      "sha256": "dd1a57ca774ed6d3a078e28abfdf2ba72c11c10b2bce7d92d2f980db285181db"
+    },
+    {
+      "path": "assets/images/formal-portrait.webp",
+      "size_bytes": 43932,
+      "sha256": "0a69fc4a9931de46b8155593724e87c6081afaad4a65e00bcbbd243c1001aa48"
+    },
+    {
+      "path": "assets/images/office-landscape.webp",
+      "size_bytes": 42352,
+      "sha256": "e90ec399ea7ddf03e4ec40325b98bf266d9cb1037d8e44e58101f232afb7c1e6"
+    },
+    {
+      "path": "assets/images/office-portrait.webp",
+      "size_bytes": 42620,
+      "sha256": "e0d7cfb550deda6b749b10cee8e25a7823cec4491483a146dc4a5063f79426c5"
+    },
+    {
+      "path": "assets/images/speaking-side.webp",
+      "size_bytes": 33964,
+      "sha256": "6edb7e3580399231081d55ef5bc45a4afeb745e494ea99b53c5c4b990c56b5c7"
+    },
+    {
+      "path": "assets/images/speaking-wide.webp",
+      "size_bytes": 43744,
+      "sha256": "4b52d4fe5abe5e011c97b6972eb585c2fa5b938a81aa09693f727678da3e164c"
+    },
+    {
+      "path": "assets/images/variants/academic-regalia-02-480.webp",
+      "size_bytes": 22322,
+      "sha256": "211946b1ea361464413ef1bfc7a1e0f6c2300f42b4cf24ba819c9b0059f0eae8"
+    },
+    {
+      "path": "assets/images/variants/academic-regalia-02-960.webp",
+      "size_bytes": 22416,
+      "sha256": "e3cbf30e1eec71875e57da1b684be41e565ad23f8256ecb90a9c920c0f747a19"
+    },
+    {
+      "path": "assets/images/variants/academic-regalia-03-480.webp",
+      "size_bytes": 29236,
+      "sha256": "fb8c7e50f15bed96268c39caaf5c76817978b18fe6b81ec4915d1b7993430832"
+    },
+    {
+      "path": "assets/images/variants/academic-regalia-03-960.webp",
+      "size_bytes": 28916,
+      "sha256": "2a3844f31245d87d79353847824a18fa93092c327f65aa1a41460c37aea29e7b"
+    },
+    {
+      "path": "assets/images/variants/academic-regalia-close-480.webp",
+      "size_bytes": 22166,
+      "sha256": "f5633762d7c7738a0e9ba26a9c0403c95bb9ebcf72c66df97ddc0a372ab46072"
+    },
+    {
+      "path": "assets/images/variants/academic-regalia-close-960.webp",
+      "size_bytes": 21550,
+      "sha256": "577b1f7d104111dedfd29cdb3d1526665b99f20b6d195560f4076db4dde596ea"
+    },
+    {
+      "path": "assets/images/variants/academic-regalia-full-480.webp",
+      "size_bytes": 24832,
+      "sha256": "d07e650ae37a53127f8de1870075b5f7e66c761b4b729747ddb7baffdfcbaedb"
+    },
+    {
+      "path": "assets/images/variants/academic-regalia-full-960.webp",
+      "size_bytes": 41226,
+      "sha256": "cec16c508a86fa8ca5ba90adb88366fcbad887eba01935d0d6e8b592c017089b"
+    },
+    {
+      "path": "assets/images/variants/formal-portrait-480.webp",
+      "size_bytes": 27854,
+      "sha256": "0fcda09cecce660e5f124e7f891fb7629b6f17a75ff7016cbaaac668cfc2afae"
+    },
+    {
+      "path": "assets/images/variants/formal-portrait-960.webp",
+      "size_bytes": 42716,
+      "sha256": "9b4522dd49d0ade46fb813d37ee996ff218ae34cca6b4fc5bfccbac9f0979463"
+    },
+    {
+      "path": "assets/images/variants/office-landscape-480.webp",
+      "size_bytes": 18588,
+      "sha256": "7fd6c3208309cc0960df9fda9147e0ae5ec3b0a25fd20a8235c69d2d9ce9954e"
+    },
+    {
+      "path": "assets/images/variants/office-landscape-960.webp",
+      "size_bytes": 40314,
+      "sha256": "45caddaab51dda32e0cacea3437bb10c2e352ed72cd2189da72f09f7aba1dd65"
+    },
+    {
+      "path": "assets/images/variants/office-portrait-480.webp",
+      "size_bytes": 27916,
+      "sha256": "7438d9c25c90a8650bc6ab2838564f5b32fcd1118e0f23fe4d60b96c5532b12e"
+    },
+    {
+      "path": "assets/images/variants/office-portrait-960.webp",
+      "size_bytes": 40762,
+      "sha256": "252a86ef0f0f003163b4e2d9accdec8969a06df7d49477b4de22fdc974bb172b"
+    },
+    {
+      "path": "assets/images/variants/speaking-side-480.webp",
+      "size_bytes": 15804,
+      "sha256": "71ff5b55947f489f7ca5eabc67dc02e2e29e183cb2b50d21c08b9b13a8e3b058"
+    },
+    {
+      "path": "assets/images/variants/speaking-side-960.webp",
+      "size_bytes": 32410,
+      "sha256": "a037e0bc662ca4d8c87ed7e3675470ca5793d2ddbdce2dbe6e98fb61513b8013"
+    },
+    {
+      "path": "assets/images/variants/speaking-wide-480.webp",
+      "size_bytes": 18616,
+      "sha256": "44f4fc62ef5ed59002922eba9cd94a47f25f711f48083a766a57f53cbd9f82c4"
+    },
+    {
+      "path": "assets/images/variants/speaking-wide-960.webp",
+      "size_bytes": 41840,
+      "sha256": "d5ef7cc88a0864bad2f46326362ed356e98ea53c08dd915fc708ffa81f9a3fc1"
+    },
+    {
+      "path": "assets/images/whatsapp-icon.png",
+      "size_bytes": 1384,
+      "sha256": "50ca6c77c842448821aced80d7a41a768d19239b0b70720fcd637239f67e7b8c"
+    },
+    {
+      "path": "assets/images/whatsapp-icon.svg",
+      "size_bytes": 893,
+      "sha256": "076673a51cc7158327f3604c7cdd84f6ea8aa247bfa4ca65da9a6d4da44bd7ca"
+    },
+    {
+      "path": "assets/video/executive-hero-loop.mp4",
+      "size_bytes": 2175747,
+      "sha256": "c8785786b3ab1b1c68202358cf06972579e86a65d404a282bdcc429f25404b63"
+    },
+    {
+      "path": "assets/video/executive-hero-poster.jpg",
+      "size_bytes": 168545,
+      "sha256": "5b1197eb6afb58644494e28fe8f59f11b326e5f0d50d5f2f03ab489130a6784d"
+    },
+    {
+      "path": "contact.html",
+      "size_bytes": 12752,
+      "sha256": "bdb9080818ce1ebb8cac3ab20fb692da52336eca99b0774c46e0882575144427"
+    },
+    {
+      "path": "css/site.css",
+      "size_bytes": 29094,
+      "sha256": "bb89888e3732ecd28bf836d62b2d193d8fda867015beaa035e564f4c749a197b"
+    },
+    {
+      "path": "docs/ASSET-GOVERNANCE.md",
+      "size_bytes": 1674,
+      "sha256": "a5ecdb64bb12b307fd93af122ded824f7112c1d7da92f1917e4cafdded9e6df9"
+    },
+    {
+      "path": "docs/CONTENT-AND-CLAIM-REGISTER.md",
+      "size_bytes": 2386,
+      "sha256": "99af778fb199bcc9bdb32529ac12735d57708a25a07f3bb7107536514bef784c"
+    },
+    {
+      "path": "docs/COOKIE-CONSENT.md",
+      "size_bytes": 873,
+      "sha256": "2fe02256f06696f6c53b155186a143a36916c6cf60136010b954f6b920738807"
+    },
+    {
+      "path": "docs/HERO-VIDEO-SHOT-PLAN.md",
+      "size_bytes": 1073,
+      "sha256": "a58b4677686ec8748aef8d882c9c6e0a243395dbd0aa5f24e867075ed0b447ce"
+    },
+    {
+      "path": "docs/IMPLEMENTATION-AND-INTEGRATION.md",
+      "size_bytes": 3154,
+      "sha256": "956dbb8f3fba2ff0532f49e4df2acaaf58416ea53465ff1b6790211d66619c2b"
+    },
+    {
+      "path": "docs/INTERNATIONAL-DARKMODE-PWA.md",
+      "size_bytes": 1240,
+      "sha256": "ead41a44ecfc65181ac6a3b6e78d81a0000b4b7cb23b4e62dbb42702a6dd1a79"
+    },
+    {
+      "path": "docs/LAUNCH-CHECKLIST.md",
+      "size_bytes": 1758,
+      "sha256": "bc1977421425bb1f1250aaac438dc1552d1df71a2901bdd5ab2f510258e2b5d8"
+    },
+    {
+      "path": "docs/NAVIGATION-UTILITY-CONTROLS-v2.3.md",
+      "size_bytes": 987,
+      "sha256": "5f8e55ddc68ac216d609657f09fcdd7a5e88cf0953b2e4d36f1e1617766b3e46"
+    },
+    {
+      "path": "docs/SEO-DOMAIN-ACTIVATION.md",
+      "size_bytes": 580,
+      "sha256": "8bdf48be4141eba923f94819f088a0a40daf688975de1c1e462a60939912830c"
+    },
+    {
+      "path": "docs/V2.5-IMPLEMENTATION-RECORD.md",
+      "size_bytes": 1778,
+      "sha256": "b7395b35f6489f82b1702dc95fe4653fc2e1a7ca63ef691d0046a00afef53116"
+    },
+    {
+      "path": "docs/V2.6-IMPLEMENTATION-RECORD.md",
+      "size_bytes": 1321,
+      "sha256": "c688c019258aaadf7358d8efee72ff678effd4a65bdf1bf13ba55ddf62b2d772"
+    },
+    {
+      "path": "docs/V2.7-IMPLEMENTATION-RECORD.md",
+      "size_bytes": 1455,
+      "sha256": "ee0e5785092aef5a0b59bfa21fa0321ccd7bab41ada161c5305aa297852c6328"
+    },
+    {
+      "path": "docs/V2.8-IMPLEMENTATION-RECORD.md",
+      "size_bytes": 1845,
+      "sha256": "28267784e641e9956afe16a118f823a7770e460ef9db647c99c0765dc5b6c326"
+    },
+    {
+      "path": "docs/V2.9-RELEASE-QA-REPORT.md",
+      "size_bytes": 3743,
+      "sha256": "30e4441d6f2b65902615b9e2dc208c2a683e9e894d769227a3fb7efbfcbeee79"
+    },
+    {
+      "path": "docs/V2.9-SOURCE-QA-RESULT.txt",
+      "size_bytes": 236,
+      "sha256": "bbb6cb4239165ad78b7aa68da2bb71f7f229c2b3eb8b2eb44965238f755d4e1c"
+    },
+    {
+      "path": "experience.html",
+      "size_bytes": 11411,
+      "sha256": "10a89016a8e5429fc2b9e4e9fd942cc8053f6c8455946f6a2e0bb925f4c8beeb"
+    },
+    {
+      "path": "expertise.html",
+      "size_bytes": 11783,
+      "sha256": "20cb57e024e55270cb83ab83321d1c1deb94b9eb520ca92d79a7732f9cb0b65a"
+    },
+    {
+      "path": "index.html",
+      "size_bytes": 17601,
+      "sha256": "e6a526cd67ec3804cc795e86db7c351bd4ee01adcafe20a3b03014b2c23e7c73"
+    },
+    {
+      "path": "insight-institutional-integrity.html",
+      "size_bytes": 12728,
+      "sha256": "54694f78083a45e56b0c20546e88c919fccff90b5ee872c312f2b6f4e4f25de2"
+    },
+    {
+      "path": "insight-invisible-architecture.html",
+      "size_bytes": 12817,
+      "sha256": "cf507fa8a9f81915bf5a0f8fd1611bc105e3d918b81fe83189387d9f444a82a9"
+    },
+    {
+      "path": "insight-records-to-insight.html",
+      "size_bytes": 12950,
+      "sha256": "f1a6b23c4421322b9e192adad5762db2b6a9269e6236bdc512e2764bc9aba2f3"
+    },
+    {
+      "path": "insights.html",
+      "size_bytes": 11075,
+      "sha256": "81e19b6c0eee812e464027690cac411ed3bd7e782070acbf460ff1491cb59a1a"
+    },
+    {
+      "path": "js/search.js",
+      "size_bytes": 1765,
+      "sha256": "15261f088db938c9acbd05b2a6822d464b22bfb1e8a15bcabe3af0917bcf72bf"
+    },
+    {
+      "path": "js/site-config.js",
+      "size_bytes": 557,
+      "sha256": "ef7752848cb19a926b970fee28b160304e24b25a6dd6c9f4afe35b23b6b54abb"
+    },
+    {
+      "path": "js/site.js",
+      "size_bytes": 13707,
+      "sha256": "c0983b1de42412b47da9eb3fec2d74fdb79293bccd8b428b037295a7dd23cb03"
+    },
+    {
+      "path": "llms-full.txt",
+      "size_bytes": 1544,
+      "sha256": "14e66cd8b8a3eed00f7c9c59f0a4f7c95fa36d338f76e0ad2bc4b7d2897df421"
+    },
+    {
+      "path": "llms.txt",
+      "size_bytes": 1210,
+      "sha256": "09fe8aecba84cde1a3990040550eea59fd3148cfcfa331df824b33d30c940c06"
+    },
+    {
+      "path": "manifest.webmanifest",
+      "size_bytes": 849,
+      "sha256": "c1b80b884dcd7bcac92e468e1a87377723979968934033b98ef3c6cf1cdde3aa"
+    },
+    {
+      "path": "netlify.toml",
+      "size_bytes": 500,
+      "sha256": "d94ebf396752546cffc63e7e781d43ac869d1810db8f466fcd22b943f4fe9a07"
+    },
+    {
+      "path": "offline.html",
+      "size_bytes": 1502,
+      "sha256": "d67b3491c1d3cabd98ca4e648caf19a771a056610bb24da82fc67715b80741dc"
+    },
+    {
+      "path": "privacy.html",
+      "size_bytes": 11159,
+      "sha256": "fee02a142f256a79e3c4492da6c53308499f17d60aef3fc2d51b254915810836"
+    },
+    {
+      "path": "projects.html",
+      "size_bytes": 10359,
+      "sha256": "62545a0be32efa19953e8f81ff528c939ae8334c36a04e710c2e14f049905b0a"
+    },
+    {
+      "path": "robots.txt",
+      "size_bytes": 45,
+      "sha256": "befa30284d46cf89ba3ab58ba65af7e987be472e9efcdd368c98cea0530e378b"
+    },
+    {
+      "path": "search-index.json",
+      "size_bytes": 47787,
+      "sha256": "e19db5d799e6bb76506c44982515adfb719866cb6bafd05326cd594746632a6b"
+    },
+    {
+      "path": "search.html",
+      "size_bytes": 2813,
+      "sha256": "81030f275d081db87a87a5530aefa8467e7848db133c786ddde03f358e3e8ee1"
+    },
+    {
+      "path": "sitemap.xml",
+      "size_bytes": 110,
+      "sha256": "1214c52cace28c40b45da48b46ef96fe9ad1bb0584cde1ba6f66c9a70a5ed5df"
+    },
+    {
+      "path": "speaking.html",
+      "size_bytes": 12911,
+      "sha256": "871dd8d9ba27eb90465816fd18b7b014cab6a2f108d43bdb1b6b32844f0cbf27"
+    },
+    {
+      "path": "sw.js",
+      "size_bytes": 3485,
+      "sha256": "1edf807a5165adf860530a6cc03d4ec908eebbe1d23260d3451bb2d32bdde57e"
+    },
+    {
+      "path": "thank-you.html",
+      "size_bytes": 8901,
+      "sha256": "d07744fdc129684f814c2287a89e9641c1ee6e59f5f291f46c8382ca8698a054"
+    },
+    {
+      "path": "tools/qa_release.py",
+      "size_bytes": 5060,
+      "sha256": "aa9c29e63a3002d039f807cd8756ce3143bc4457aea0a396bbb5e7eea45dac07"
+    },
+    {
+      "path": "tools-build-seo.py",
+      "size_bytes": 1822,
+      "sha256": "d81bc7710611d16d8f766855e3186a9f1f2c7cc6d6e04f97347e2867bd8c461b"
+    }
   ]
 }
