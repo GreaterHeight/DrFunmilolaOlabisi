@@ -1,4 +1,4 @@
-# Dr. Funmilola Olabisi — Personal Brand & Digital Authority Website v2.9
+# Dr. Funmilola Olabisi — Personal Brand & Digital Authority Website v3.0
 
 Premium editorial website implementation by GreaterHeight Technologies.
 
@@ -58,3 +58,8 @@ See `docs/` for implementation, content and launch notes.
 - Corrected the service-worker update prompt: newly installed waiting workers now receive the `SKIP_WAITING` message, matching the already-waiting-worker path. The page reload is driven by `controllerchange`, avoiding a reload that left the waiting worker inactive.
 - Added `tools/qa_release.py`, a repeatable source-package QA script covering all 16 HTML routes, local references, unique IDs, headings, image alt attributes, JSON-LD syntax, required form consent, manifest assets, service-worker precache paths and JavaScript syntax.
 - Added a release QA report and a browser/device acceptance matrix. Source QA is not represented as live browser, accessibility certification or production acceptance.
+
+
+## v3.0 release status
+
+This is a production-readiness candidate and staging handover package. See `docs/V3.0-PRODUCTION-READINESS-AND-ACCEPTANCE.md`. It is not production accepted; browser and hosting-dependent checks remain open.

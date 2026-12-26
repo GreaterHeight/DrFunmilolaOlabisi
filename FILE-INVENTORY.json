@@ -1,5 +1,7 @@
 {
-  "release": "v2.9",
+  "package": "Dr-Funmilola-Olabisi-Website-v3.0",
+  "generated": "2026-12-26",
+  "file_count": 86,
   "files": [
     {
       "path": "Image-prompts.md",
@@ -8,8 +10,8 @@
     },
     {
       "path": "README.md",
-      "size_bytes": 3909,
-      "sha256": "d6a27781fc0b989a440ed05ef778f131ebdc97c991f7d16bf5c3469b56d14120"
+      "size_bytes": 4143,
+      "sha256": "9af3a16af64ff575dd456234cb68e2a1fb7e8fa6f761bb711fa753b539c991cb"
     },
     {
       "path": "about.html",
@@ -212,6 +214,11 @@
       "sha256": "a5ecdb64bb12b307fd93af122ded824f7112c1d7da92f1917e4cafdded9e6df9"
     },
     {
+      "path": "docs/ASSET-REGISTER.csv",
+      "size_bytes": 8783,
+      "sha256": "f6397db6909acfe8719f9a626adf8704ec341c81f9b7e23e890f54659fcb4852"
+    },
+    {
       "path": "docs/CONTENT-AND-CLAIM-REGISTER.md",
       "size_bytes": 2386,
       "sha256": "99af778fb199bcc9bdb32529ac12735d57708a25a07f3bb7107536514bef784c"
@@ -280,6 +287,21 @@
       "path": "docs/V2.9-SOURCE-QA-RESULT.txt",
       "size_bytes": 236,
       "sha256": "bbb6cb4239165ad78b7aa68da2bb71f7f229c2b3eb8b2eb44965238f755d4e1c"
+    },
+    {
+      "path": "docs/V3.0-PRODUCTION-READINESS-AND-ACCEPTANCE.md",
+      "size_bytes": 5374,
+      "sha256": "a77bdfe84f24b8c30948f6a7b5cd949635577011dcc89424dee3c5d2e2c84547"
+    },
+    {
+      "path": "docs/V3.0-SOURCE-QA-RESULT.txt",
+      "size_bytes": 1300,
+      "sha256": "b6eb5f431ecdf09dc2a321e6d382dd43816aae9a992e9a43b8ec2f83100e2756"
+    },
+    {
+      "path": "docs/V3.0-STAGING-HANDOVER-CHECKLIST.md",
+      "size_bytes": 1559,
+      "sha256": "383603a3431802ea5d00eee24e814216f3c194c47e05a0efbaf146cc9e09c690"
     },
     {
       "path": "experience.html",
